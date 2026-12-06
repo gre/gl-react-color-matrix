@@ -1,6 +1,6 @@
 # gl-react-color-matrix ![](https://img.shields.io/npm/v/gl-react-color-matrix.svg) ![](https://img.shields.io/badge/gl--react->= 2.1-05F561.svg) ![](https://img.shields.io/badge/gl--react-dom%20%7C%20native-f90.svg)
 
-[Universal](https://projectseptemberinc.gitbooks.io/gl-react/content/docs/universal.html) gl-react **color-matrix effect**
+[Universal](https://github.com/gre/gl-react) gl-react **color-matrix effect**
 
 ## Props
 
